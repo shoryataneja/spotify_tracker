@@ -1,5 +1,7 @@
 import { useState, useCallback, useEffect } from 'react';
 import { spotifyApi, SpotifyApiError } from '../services/secureSpotifyApi';
+
+// Custom hook for Spotify API integration with fallback to mock data
 import { getDefaultArtist, searchArtist as mockSearchArtist, getArtistStats as mockGetArtistStats } from '../services/mockSpotifyApi';
 import { analytics } from '../utils/analytics';
 
