@@ -1,5 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Music } from 'lucide-react';
+
+// Component imports
 import SearchBar from './components/SearchBar';
 import ArtistCard from './components/ArtistCard';
 import StatsCard from './components/StatsCard';
