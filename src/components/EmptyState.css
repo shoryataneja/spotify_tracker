@@ -1,0 +1,108 @@
+.empty-state {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.empty-content {
+  max-width: 500px;
+}
+
+.empty-icon {
+  color: rgba(255, 255, 255, 0.4);
+  margin-bottom: 2rem;
+}
+
+.empty-state h2 {
+  color: white;
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.empty-state p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.search-suggestions {
+  margin-top: 2rem;
+}
+
+.search-suggestions > span {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  display: block;
+  margin-bottom: 1rem;
+}
+
+.suggestion-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  justify-content: center;
+}
+
+.tag {
+  background: rgba(29, 185, 84, 0.2);
+  color: #1db954;
+  padding: 0.5rem 1rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  font-weight: 500;
+  border: 1px solid rgba(29, 185, 84, 0.3);
+}
+
+.no-results {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+  text-align: center;
+  padding: 3rem 2rem;
+}
+
+.no-results-content {
+  max-width: 500px;
+}
+
+.no-results-icon {
+  color: rgba(239, 68, 68, 0.7);
+  margin-bottom: 1.5rem;
+}
+
+.no-results h3 {
+  color: white;
+  font-size: 1.8rem;
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.no-results p {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+}
+
+.search-recommendations p {
+  color: rgba(255, 255, 255, 0.8);
+  font-weight: 500;
+  margin-bottom: 1rem;
+}
+
+.recommendation-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 0.5rem;
+  text-align: left;
+}
+
+.recommendation-list span {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.95rem;
+}
